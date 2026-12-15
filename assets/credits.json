@@ -1,0 +1,13 @@
+{
+  "nota": "Anota aquí autor, licencia y origen de cada fotografía que añadas a assets/img/.",
+  "imagenes": [
+    {
+      "archivo": "rama-cerezo.webp",
+      "origen": "Recortada de la imagen promocional/logotipo de KASUMI facilitada por el cliente (sin la media esfera roja)."
+    },
+    {
+      "archivo": "(trazos SVG del kanji 霞 en la pantalla de carga)",
+      "origen": "Orden y recorrido de trazos derivados de KanjiVG (Ulrich Apel), licencia CC BY-SA 3.0, http://kanjivg.tagaini.net. Los trazos se han reinterpretado con grosor de pincel; esta obra derivada mantiene la licencia CC BY-SA 3.0."
+    }
+  ]
+}
